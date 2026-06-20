@@ -1,0 +1,48 @@
+PROJECT: Email Extractor Automation Script
+
+GOAL
+-----
+Extract all email addresses from a text file and save them
+to a separate output file.
+
+INTERNSHIP TASK
+---------------
+CodeAlpha Python Internship
+Task 3: Task Automation with Python Scripts
+
+CORE FEATURES
+-------------
+1. Read a text file.
+2. Extract all email addresses using Regular Expressions.
+3. Save extracted emails to another text file.
+4. Display extracted emails on screen.
+
+EXTRA FEATURES
+--------------
+1. Remove duplicate emails.
+2. Count total emails found.
+3. Count unique emails saved.
+4. Display extraction summary.
+
+INPUT FILE
+----------
+sample_input.txt
+
+OUTPUT FILE
+-----------
+extracted_emails.txt
+
+KEY CONCEPTS USED
+-----------------
+1. re (Regular Expressions)
+2. File Handling
+3. Sets
+4. Functions
+5. String Processing
+
+CODE REQUIREMENTS
+-----------------
+1. Use functions.
+2. Add comments.
+3. Keep code beginner-friendly.
+4. Use only Python standard library.

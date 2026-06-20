@@ -1,0 +1,19 @@
+START
+
+Read sample_input.txt
+        ↓
+Extract Emails Using Regex
+        ↓
+Any Emails Found?
+ ├── No → Show Message
+ └── Yes
+        ↓
+Remove Duplicate Emails
+        ↓
+Save Emails To extracted_emails.txt
+        ↓
+Display Emails
+        ↓
+Display Summary
+        ↓
+END
